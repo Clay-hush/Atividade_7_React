@@ -1,0 +1,6 @@
+import { Link } from 'react-router-dom'
+const palettes = ['bg-[#e6ebd9]', 'bg-[#f0e6d7]', 'bg-[#dce9e5]', 'bg-[#eee2e1]']
+const icons = ['✳', '◉', '⌘', '✿']
+export default function PostCard({ post, index = 0 }) {
+  return <article className="group overflow-hidden rounded-3xl border border-ink/[.07] bg-white transition hover:-translate-y-1 hover:shadow-soft dark:border-white/[.08] dark:bg-white/[.04]"><div className={`relative flex h-36 items-center justify-center ${palettes[index % palettes.length]} dark:brightness-[.82]`}><span className="font-display text-6xl text-ink/70">{icons[index % icons.length]}</span><span className="absolute bottom-4 left-5 rounded-full bg-white/70 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-ink/65">Leitura · {4 + index} min</span></div><div className="p-5"><p className="mb-2 text-xs font-semibold uppercase tracking-[.14em] text-leaf">Ideia {String(index + 1).padStart(2, '0')}</p><h3 className="line-clamp-2 min-h-[3.5rem] font-display text-lg font-bold capitalize leading-snug">{post.title}</h3><p className="mt-3 line-clamp-2 text-sm leading-relaxed text-ink/55 dark:text-white/55">{post.body}</p><Link to="/explorar" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-leaf transition group-hover:gap-3 dark:text-[#a8c69d]">Continuar lendo <span>→</span></Link></div></article>
+}

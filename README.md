@@ -1,1 +1,3 @@
-# Atividade_7_React
+Qual a importância de separar as páginas (`pages`) dos componentes reutilizáveis (`components`) e da lógica de API (`services`) em um projeto React que está crescendo?
+
+Essa separação deixa cada parte do projeto responsável por uma tarefa clara. As páginas organizam o conteúdo e a experiência de cada rota; os componentes guardam elementos que podem ser reaproveitados em várias telas; e os serviços concentram a comunicação com APIs. Assim, fica mais fácil encontrar e atualizar o código, reaproveitar soluções sem duplicação e corrigir problemas sem afetar partes que não têm relação. Conforme o projeto cresce e novas pessoas passam a colaborar, essa organização também facilita a leitura, os testes e a evolução da aplicação.
